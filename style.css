@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+background: linear-gradient(135deg,#141e30,#243b55);
+    font-family: Arial,sans-serif;
+}
+
+.calculator{
+    width:350px;
+    padding: 25px; 
+    border-radius: 25px;
+
+ background:rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0 ,0.4);   
+}
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+#display{
+    width: 100%;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 28px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.buttons{
+    display: grid;
+grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+}
+
+button{
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    cursor: pointer;
+    background-color: rgba(255,255,255,0.2);
+    color: white;
+    transition:0.3s;
+}
+
+button:hover{
+    background: #00c6ff;
+    transform: scale(1.05);
+}    
+    let display = document.getElementById("display");
+
+function add(value) {
+    display.value += value;
+}
+
+function clearDisplay() {
+    display.value = "";
+}
+
+function calculate() {
+    display.value = eval(display.value);
+}
+
+
+
+
+
